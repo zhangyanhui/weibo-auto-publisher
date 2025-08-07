@@ -1,0 +1,25 @@
+[project]
+name = "weibo-auto-publisher"
+version = "0.1.0"
+description = "智能微博自动发布系统 - 集成AI生成财运、退休计算和随机网友互动功能"
+authors = [
+    {name = "微博自动发布系统开发团队"},
+]
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+keywords = ["weibo", "auto-publish", "ai", "fortune", "retirement-calculator"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "django-scheduler>=0.10.1",
+    "requests>=2.32.4",
+    "dashscope>=1.0.0",
+]
